@@ -13,7 +13,7 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../i860Xp"),
-        .package(path: "../MacXT/Packages/MacXTChips"),
+        .package(path: "../MacXTChips"),
         .package(path: "../MacXT/Packages/MacXTHost")
     ],
     targets: [
