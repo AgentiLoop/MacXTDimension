@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(path: "../i860Xp"),
         .package(path: "../MacXTChips"),
-        .package(path: "../MacXT/Packages/MacXTHost")
+        .package(path: "../MacXTHost")
     ],
     targets: [
         .target(name: "NeXTdimension", dependencies: [.product(name: "i860Xp", package: "i860Xp"), .product(name: "Bt463RAMDAC", package: "MacXTChips"), .product(name: "GuestScreen", package: "MacXTHost")], path: "NeXTdimension/Sources/NeXTdimension"),
