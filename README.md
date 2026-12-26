@@ -14,9 +14,8 @@ Swift 6.0 or later and macOS 14 or later. Keep these repositories beside one ano
 
 ```text
 GitHub/
-  MacXT/
-    Packages/MacXTChips/
-    Packages/MacXTHost/
+  MacXTChips/
+  MacXTHost/
   MacXTDimension/
   i860Xp/
 ```
@@ -24,11 +23,11 @@ GitHub/
 Dependencies are local Swift packages:
 
 - `../i860Xp`: the `i860Xp` processor library.
-- `../MacXT/Packages/MacXTChips`: `Bt463RAMDAC`.
-- `../MacXT/Packages/MacXTHost`: `GuestScreen`.
+- `../MacXTChips`: `Bt463RAMDAC`.
+- `../MacXTHost`: `GuestScreen`.
 
-The latter two dependencies remain inside MacXT and require access to that checkout.
-This public repository is not yet independently buildable without them.
+All three dependencies are standalone sibling repositories; no MacXT app checkout
+is required. Keep the local checkout layout shown above.
 MacXT's `MacXTMachine`, `MacXTPlus`, and `MacXTCore` packages use this sibling checkout.
 
 ## Build and test
