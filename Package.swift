@@ -12,8 +12,8 @@ let package = Package(
         .library(name: "NeXTdimension", targets: ["NeXTdimension"])
     ],
     dependencies: [
-        .package(url: "https://github.com/AgentiLoop/i860Xp.git", revision: "bde1bb4319ad6b7426797573cda5495eb2b86a9f"),
-        .package(url: "https://github.com/AgentiLoop/MacXTChips.git", revision: "9f67dbe979aed545b72bc3b1c4bc6112a1505b03"),
+        .package(url: "https://github.com/AgentiLoop/i860Xp.git", revision: "b95b2fa5ce7b9afb639c3eb7fbaa152f3131064f"),
+        .package(url: "https://github.com/AgentiLoop/MacXTChips.git", revision: "21099a9b45dc5a4ec9c67c86e97510945cb0aa22"),
         .package(url: "https://github.com/AgentiLoop/MacXTHost.git", revision: "aee4784fbf0fb442227c51620e9cae426d3909d9")
     ],
     targets: [
