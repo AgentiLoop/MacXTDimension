@@ -12,9 +12,9 @@ let package = Package(
         .library(name: "NeXTdimension", targets: ["NeXTdimension"])
     ],
     dependencies: [
-        .package(url: "https://github.com/AgentiLoop/i860Xp.git", revision: "788b6b523899f8cb688be2bc9571f98e1dad8a4f"),
-        .package(url: "https://github.com/AgentiLoop/MacXTChips.git", revision: "fbeb829d8a9b5fd1697080293f1785f07a25deb6"),
-        .package(url: "https://github.com/AgentiLoop/MacXTHost.git", revision: "f95149a862475b8bea1664fb6bafc3e6b42b4b70")
+        .package(url: "https://github.com/AgentiLoop/i860Xp.git", revision: "bde1bb4319ad6b7426797573cda5495eb2b86a9f"),
+        .package(url: "https://github.com/AgentiLoop/MacXTChips.git", revision: "9f67dbe979aed545b72bc3b1c4bc6112a1505b03"),
+        .package(url: "https://github.com/AgentiLoop/MacXTHost.git", revision: "aee4784fbf0fb442227c51620e9cae426d3909d9")
     ],
     targets: [
         .target(name: "NeXTdimension", dependencies: [.product(name: "i860Xp", package: "i860Xp"), .product(name: "Bt463RAMDAC", package: "MacXTChips"), .product(name: "GuestScreen", package: "MacXTHost")], path: "NeXTdimension/Sources/NeXTdimension"),

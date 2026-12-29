@@ -1,5 +1,17 @@
 # MacXTDimension
 
+## License and attribution
+
+**MacXT is based on Previous NeXT Emulator.** This package is part of the
+MacXT project and is distributed under **GPL-2.0-or-later**; see [LICENSE](LICENSE).
+Previous is by Andreas Grabher, Simon Schubiger, Gilles Fétis and its contributors.
+See [Previous](https://previous.nextcommunity.net/) and its
+[source](https://sourceforge.net/projects/previous/).
+
+The separate M68K package retains its existing MIT license and is not relicensed.
+Existing third-party copyright and license notices remain applicable.
+No NeXT ROM or operating-system license is granted by this project.
+
 The NeXTdimension NextBus graphics board for [MacXT](https://github.com/AgentiLoop/MacXT),
 implemented in Swift. Public repository: [AgentiLoop/MacXTDimension](https://github.com/AgentiLoop/MacXTDimension).
 
@@ -56,5 +68,5 @@ refer to the earlier MacXT checkout, not this repository's current layout. The r
 starts with a fresh Git history; that does not change the source's provenance.
 
 Copyright (c) 2026 AgentiLoop.ai, a Logos InkPen LLC company.
-Distributed under the [MIT License](LICENSE). See [NOTICE.md](NeXTdimension/NOTICE.md)
+Distributed under the [GPL-2.0-or-later License](LICENSE). See [NOTICE.md](NeXTdimension/NOTICE.md)
 for the implementation's provenance and limitations.

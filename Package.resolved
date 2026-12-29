@@ -1,0 +1,30 @@
+{
+  "originHash" : "f6b95a0be1171635b70899e3e4f3d8e6ce7d0c6e9437b266b0531db2910861bb",
+  "pins" : [
+    {
+      "identity" : "i860xp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AgentiLoop/i860Xp.git",
+      "state" : {
+        "revision" : "bde1bb4319ad6b7426797573cda5495eb2b86a9f"
+      }
+    },
+    {
+      "identity" : "macxtchips",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AgentiLoop/MacXTChips.git",
+      "state" : {
+        "revision" : "9f67dbe979aed545b72bc3b1c4bc6112a1505b03"
+      }
+    },
+    {
+      "identity" : "macxthost",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AgentiLoop/MacXTHost.git",
+      "state" : {
+        "revision" : "aee4784fbf0fb442227c51620e9cae426d3909d9"
+      }
+    }
+  ],
+  "version" : 3
+}
