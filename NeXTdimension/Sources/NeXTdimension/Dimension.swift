@@ -1,3 +1,12 @@
+// Historical source credit: Previous NeXT Emulator and its contributors.
+// MacXT 4f9cee8 Sources/MacXT/Dimension.swift:407-408 aliases DMA register
+// $10D0 to $10B0, matching Previous r1901 src/dimension/nd_devs.cpp:263-271,
+// 363-374. Its IIC busy countdown (:439,452) also matches nd_devs.cpp:441-444,
+// 490-497. These distinctive policies support the earlier board model's credit.
+// The replacement below no longer models those registers or that countdown;
+// this is historical attribution, not a claim that its routines are unchanged.
+// Previous's source notice is GPL-2.0-or-later; see this package's NOTICE.md.
+//
 // The NeXTdimension board as its i860 and its host see it: memory, the registers the guests
 // use, the slot's interface chip. Written from this module's CLEANROOM_SPEC.md, Part 3 (3.2 to
 // 3.9), whose rules were re-derived in December 2026; Part 6 has the evidence for each.
