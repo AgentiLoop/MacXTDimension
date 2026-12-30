@@ -1,5 +1,5 @@
 {
-  "originHash" : "2c146660126443bcc31876ba58fde7679524112ca6209a14b964fb075a179d4a",
+  "originHash" : "58dcedc24053569e7c4627aa87bc7aeaad59a0acad8ffce3572d2ebd60c9c563",
   "pins" : [
     {
       "identity" : "i860xp",
@@ -14,7 +14,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/AgentiLoop/MacXTChips.git",
       "state" : {
-        "revision" : "21099a9b45dc5a4ec9c67c86e97510945cb0aa22"
+        "revision" : "310a54cb5dced4cb7f7de6b69283eeab58f90305"
       }
     },
     {
